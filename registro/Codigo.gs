@@ -44,10 +44,13 @@ const LISTAS = [
   ['Questões estilo UFRGS', 'Lista 1'],
   ['Questões estilo UFRGS', 'Lista 2'],
   ['Questões estilo UFRGS', 'Lista 3'],
-  ['Questões estilo UFRGS', 'Lista 4']
+  ['Questões estilo UFRGS', 'Lista 4'],
+  ['Partiu PUCRS MED', 'Lista 1'],
+  ['Partiu PUCRS MED', 'Lista 2'],
+  ['Partiu PUCRS MED', 'Lista 3']
 ];
 const ROTULOS = { 'Revisão ENEM': 'ENEM', 'Eletromagnetismo': 'Eletromag.', 'Calorimetria': 'Calorimetria',
-  'Ondulatória': 'Ondas', 'Eletricidade e circuitos': 'Circuitos', 'Questões estilo UFRGS': 'UFRGS' };
+  'Ondulatória': 'Ondas', 'Eletricidade e circuitos': 'Circuitos', 'Questões estilo UFRGS': 'UFRGS', 'Partiu PUCRS MED': 'PUCRS' };
 const rotulo = l => (ROTULOS[l[0]] || l[0]) + ' ' + l[1];
 const LINHAS = 80; // linhas preparadas por turma
 

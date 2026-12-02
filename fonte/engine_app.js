@@ -122,6 +122,30 @@ const SITE = {
           cls: 'th-ondas', estilo: 'bloco', deco: 'colisao',
           tools: TOOLS_U4, Q: Q_U4 }
       ]
+    },
+    {
+      id: 'pucrs', ico: '<span style="font-size:10.5px;letter-spacing:0">MED</span>', nome: 'Partiu PUCRS MED', cls: 'th-enem', estilo: 'estrada', deco: 'conquista',
+      resumo: 'Questões no formato da PUCRS Medicina: quatro alternativas, contextos de saúde, lacunas e afirmativas. Uma lista para os conteúdos de cada série do Ensino Médio.',
+      listas: [
+        { id: '1serie', key: 'cib3-pucrs-1serie-v1', num: 1,
+          titulo: 'Conteúdos da 1ª série',
+          resumo: 'Movimento, forças, equilíbrio, energia, impulso e hidrostática.',
+          intro: 'Do SAMU à pesagem hidrostática: a Mecânica e a Hidrostática como a PUCRS cobra, sempre com quatro alternativas.',
+          cls: 'th-mec', estilo: 'bloco', deco: 'forcas',
+          tools: TOOLS_P1, Q: Q_P1 },
+        { id: '2serie', key: 'cib3-pucrs-2serie-v1', num: 2,
+          titulo: 'Conteúdos da 2ª série',
+          resumo: 'Calorimetria, gases, propagação do calor, ondas, som, espelhos, lentes e fibras ópticas.',
+          intro: 'Da compressa de gelo ao endoscópio: Termologia, Ondulatória e Óptica em contextos de saúde.',
+          cls: 'th-ondas', estilo: 'onda', deco: 'onda',
+          tools: TOOLS_P2, Q: Q_P2 },
+        { id: '3serie', key: 'cib3-pucrs-3serie-v1', num: 3,
+          titulo: 'Conteúdos da 3ª série',
+          resumo: 'Cargas, circuitos, potência, campo magnético, indução, radiações, fótons, meia-vida e relatividade.',
+          intro: 'Da UTI à radioterapia: Eletricidade, Magnetismo e a Física Moderna, que vem ganhando espaço na prova.',
+          cls: 'th-eletr', estilo: 'circuito', deco: 'circuito',
+          tools: TOOLS_P3, Q: Q_P3 }
+      ]
     }
   ]
 };
